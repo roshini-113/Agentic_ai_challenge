@@ -1,0 +1,2 @@
+[console_scripts]
+desk = agentic_ai_challenge.cli:main

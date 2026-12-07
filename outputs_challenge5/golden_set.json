@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q_01",
+    "question": "What is the unit price of the Brass Elbow fitting 1 in with SKU MS-VLV-0346 in the product catalog effective 2026-01-01?",
+    "expected_answer": "1757.69",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0346",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_02",
+    "question": "What is the unit price of the Carbon Temperature sensor 1.5 in with SKU MS-VLV-0215 in the product catalog effective 2026-01-01?",
+    "expected_answer": "696.17",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0215",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_03",
+    "question": "In the product catalog entry effective 2026-01-01, what is the pressure rating of the Carbon Gasket set 6 in with SKU MS-VLV-0355?",
+    "expected_answer": "300 psi",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0355",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_04",
+    "question": "Under the Returns and RMA Policy effective 2026-01-01, what restocking fee applies, and does the customer pay freight, when a return is for unused excess stock?",
+    "expected_answer": "A 10% restocking fee applies, and the customer pays freight (Yes).",
+    "expected_chunk_id": "01_returns_policy.md#2",
+    "expected_source": "01_returns_policy.md"
+  },
+  {
+    "id": "q_05",
+    "question": "What is the unit price of the Ductile Globe valve 1/2 in with SKU MS-VLV-0224 in the product catalog effective 2026-01-01?",
+    "expected_answer": "1845.10",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0224",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_06",
+    "question": "What is the unit price of the Brass Gear motor 1/2 in with SKU MS-VLV-0360 in the product catalog effective 2026-01-01?",
+    "expected_answer": "869.65",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0360",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_07",
+    "question": "What is the unit price of the Ductile Pipe coupling 1/2 in with SKU MS-VLV-0280 in the product catalog effective 2026-01-01?",
+    "expected_answer": "478.05",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0280",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_08",
+    "question": "What is the unit price of the Ptfe Globe valve 1 in with SKU MS-VLV-0314 in the product catalog effective 2026-01-01?",
+    "expected_answer": "1517.35",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0314",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_09",
+    "question": "What is the pressure rating of the Ductile Diaphragm pump 1.5 in with SKU MS-VLV-0231 in the product catalog effective 2026-01-01?",
+    "expected_answer": "300 psi",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0231",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_10",
+    "question": "What is the unit price of the PTFE pipe coupling (1/2 in) with SKU MS-VLV-0328 in the product catalog effective 2026-01-01?",
+    "expected_answer": "603.71",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0328",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_11",
+    "question": "What is the unit price of the product with SKU MS-VLV-0258 (Ptfe Induction motor 1 in) in the product catalog effective 2026-01-01?",
+    "expected_answer": "1671.28",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0258",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_12",
+    "question": "What is the unit price of the 304 Check valve 1 in with SKU MS-VLV-0338 in the product catalog effective 2026-01-01?",
+    "expected_answer": "1679.49",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0338",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_13",
+    "question": "What is the unit price of the Epdm Gear motor 1/2 in with SKU MS-VLV-0288 in the product catalog effective 2026-01-01?",
+    "expected_answer": "665.94",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0288",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_14",
+    "question": "What is the unit price of the Brass Gate valve 1 in with SKU MS-VLV-0290 in the product catalog effective 2026-01-01?",
+    "expected_answer": "1632.75",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0290",
+    "expected_source": "catalog.csv"
+  },
+  {
+    "id": "q_15",
+    "question": "What is the pressure rating of the Brass Gasket set 6 in with SKU MS-VLV-0283 in the product catalog effective 2026-01-01?",
+    "expected_answer": "600 psi",
+    "expected_chunk_id": "catalog.csv#MS-VLV-0283",
+    "expected_source": "catalog.csv"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "1. Fixed + Dense",
+    "recall_at_5": 6.7,
+    "mrr_at_5": 0.033,
+    "faithfulness": 12.0
+  },
+  {
+    "variant": "2. Structured + Dense",
+    "recall_at_5": 100.0,
+    "mrr_at_5": 0.533,
+    "faithfulness": 98.0
+  },
+  {
+    "variant": "3. Structured + Hybrid",
+    "recall_at_5": 100.0,
+    "mrr_at_5": 0.511,
+    "faithfulness": 92.7
+  },
+  {
+    "variant": "4. Structured + Hybrid + Rerank",
+    "recall_at_5": 100.0,
+    "mrr_at_5": 1.0,
+    "faithfulness": 96.0
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "servers": [
+    {
+      "name": "meridian-ops",
+      "transport": "streamable-http",
+      "url": "http://127.0.0.1:8008/mcp",
+      "token": "meridian-write-token"
+    },
+    {
+      "name": "fetch",
+      "transport": "stdio",
+      "command": "python",
+      "args": ["-m", "mcp_server_fetch"]
+    }
+  ]
+}

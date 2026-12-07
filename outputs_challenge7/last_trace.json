@@ -1,0 +1,759 @@
+{
+  "goal": "Check all delayed orders in the database, look up our delayed-shipment policy, and draft an update email in the outbox for each affected customer.",
+  "stop_reason": "completed",
+  "steps_taken": 4,
+  "total_tokens": 27861,
+  "elapsed_sec": 15.3,
+  "trace": [
+    {
+      "step": 1,
+      "tool": "manage_todo",
+      "arguments": {
+        "action": "create",
+        "tasks": [
+          "Query delayed orders",
+          "Look up delayed-shipment and compensation policies",
+          "Check stock/catalog for affected items as needed",
+          "Draft email per affected customer",
+          "Summarize"
+        ]
+      },
+      "output": {
+        "ok": true,
+        "plan": [
+          {
+            "step": 0,
+            "task": "Query delayed orders",
+            "done": false
+          },
+          {
+            "step": 1,
+            "task": "Look up delayed-shipment and compensation policies",
+            "done": false
+          },
+          {
+            "step": 2,
+            "task": "Check stock/catalog for affected items as needed",
+            "done": false
+          },
+          {
+            "step": 3,
+            "task": "Draft email per affected customer",
+            "done": false
+          },
+          {
+            "step": 4,
+            "task": "Summarize",
+            "done": false
+          }
+        ]
+      },
+      "latency_ms": 1.89,
+      "step_tokens": 2324
+    },
+    {
+      "step": 1,
+      "tool": "query_orders",
+      "arguments": {
+        "min_delay_days": 1
+      },
+      "output": {
+        "ok": true,
+        "count": 0,
+        "orders": []
+      },
+      "latency_ms": 28.33,
+      "step_tokens": 2324
+    },
+    {
+      "step": 1,
+      "tool": "search_policies",
+      "arguments": {
+        "query": "delayed shipment policy"
+      },
+      "output": {
+        "ok": true,
+        "query": "delayed shipment policy",
+        "passages": [
+          {
+            "citation": "[03_shipping_policy.md#0]",
+            "effective_date": "2026-02-15",
+            "section": "Shipping and Delivery Policy",
+            "text": "[Document: Shipping and Delivery Policy | File: 03_shipping_policy.md | Section: Shipping and Delivery Policy | Effective Date: 2026-02-15]\n**Document ID:** POL-SHP-003  \n**Effective date:** 2026-02-15  \n**Owner:** Logistics\n\nIn-stock orders normally leave the warehouse within 2 business days after credit and order validation. Made-to-order products have a quoted lead time. Tracking details are emailed when the carrier accepts the shipment."
+          },
+          {
+            "citation": "[01_returns_policy.md#0]",
+            "effective_date": "2026-01-01",
+            "section": "Returns and RMA Policy",
+            "text": "[Document: Returns and RMA Policy | File: 01_returns_policy.md | Section: Returns and RMA Policy | Effective Date: 2026-01-01]\n**Document ID:** POL-RET-001  \n**Effective date:** 2026-01-01  \n**Owner:** Customer Operations"
+          },
+          {
+            "citation": "[12_returns_policy_legacy.md#2]",
+            "effective_date": "2025-04-01",
+            "section": "Returns and RMA Policy — Legacy Revision",
+            "text": "[Document: Returns and RMA Policy — Legacy Revision | File: 12_returns_policy_legacy.md | Section: Returns and RMA Policy — Legacy Revision | Effective Date: 2025-04-01]\n**Important:** This document is retained for historical audit purposes and is not the active policy after 2026-01-01. It intentionally differs from the current Returns and RMA Policy."
+          },
+          {
+            "citation": "[02_warranty_policy.md#0]",
+            "effective_date": "2025-07-01",
+            "section": "Product Warranty Policy",
+            "text": "[Document: Product Warranty Policy | File: 02_warranty_policy.md | Section: Product Warranty Policy | Effective Date: 2025-07-01]\n**Document ID:** POL-WAR-002  \n**Effective date:** 2025-07-01  \n**Owner:** Quality and Compliance\n\nStandard catalog products carry a **12-month warranty from shipment** against defects in materials and workmanship. The warranty does not cover improper installation, normal wear, corrosion caused by incompatible media, unauthorized modification, or operation outside published specifications.\n\nCustomers must provide the order ID, SKU, serial number (if present), installation date, and a description of the failure. Quality may request photographs or return of the product for inspection. Approved claims are repaired, replaced, or credited at the company's discretion. Freight for an approved warranty return is covered by the company."
+          }
+        ]
+      },
+      "latency_ms": 2.12,
+      "step_tokens": 2324
+    },
+    {
+      "step": 1,
+      "tool": "search_policies",
+      "arguments": {
+        "query": "apology compensation for delays"
+      },
+      "output": {
+        "ok": true,
+        "query": "apology compensation for delays",
+        "passages": [
+          {
+            "citation": "[01_returns_policy.md#1]",
+            "effective_date": "2026-01-01",
+            "section": "Standard returns",
+            "text": "[Document: Returns and RMA Policy | File: 01_returns_policy.md | Section: Standard returns | Effective Date: 2026-01-01]\nCustomers may request a return authorization (RMA) within **30 calendar days** of delivery for unused, standard-stock products in resalable condition. An RMA number must appear on the outside of the package. Returns without authorization may be refused."
+          },
+          {
+            "citation": "[08_product_specifications_policy.md#0]",
+            "effective_date": "2025-11-01",
+            "section": "Product Specifications and Substitutions",
+            "text": "[Document: Product Specifications and Substitutions | File: 08_product_specifications_policy.md | Section: Product Specifications and Substitutions | Effective Date: 2025-11-01]\n**Document ID:** POL-SPC-008  \n**Effective date:** 2025-11-01  \n**Owner:** Product Engineering\n\nCatalog specifications are the approved reference for material, size, pressure rating, connection type, and compatibility. Similar-looking products are not automatically interchangeable. Any substitution requires customer approval and engineering confirmation where pressure boundary, wetted material, or safety classification changes.\n\nIf an email description is ambiguous, ask for the SKU, dimensions, material, or application before quoting. Never infer a pressure rating from product appearance."
+          },
+          {
+            "citation": "[02_warranty_policy.md#0]",
+            "effective_date": "2025-07-01",
+            "section": "Product Warranty Policy",
+            "text": "[Document: Product Warranty Policy | File: 02_warranty_policy.md | Section: Product Warranty Policy | Effective Date: 2025-07-01]\n**Document ID:** POL-WAR-002  \n**Effective date:** 2025-07-01  \n**Owner:** Quality and Compliance\n\nStandard catalog products carry a **12-month warranty from shipment** against defects in materials and workmanship. The warranty does not cover improper installation, normal wear, corrosion caused by incompatible media, unauthorized modification, or operation outside published specifications.\n\nCustomers must provide the order ID, SKU, serial number (if present), installation date, and a description of the failure. Quality may request photographs or return of the product for inspection. Approved claims are repaired, replaced, or credited at the company's discretion. Freight for an approved warranty return is covered by the company."
+          },
+          {
+            "citation": "[12_returns_policy_legacy.md#2]",
+            "effective_date": "2025-04-01",
+            "section": "Returns and RMA Policy — Legacy Revision",
+            "text": "[Document: Returns and RMA Policy — Legacy Revision | File: 12_returns_policy_legacy.md | Section: Returns and RMA Policy — Legacy Revision | Effective Date: 2025-04-01]\n**Important:** This document is retained for historical audit purposes and is not the active policy after 2026-01-01. It intentionally differs from the current Returns and RMA Policy."
+          }
+        ]
+      },
+      "latency_ms": 2.08,
+      "step_tokens": 2324
+    },
+    {
+      "step": 2,
+      "tool": "query_orders",
+      "arguments": {
+        "min_delay_days": 0
+      },
+      "output": {
+        "ok": true,
+        "count": 0,
+        "orders": []
+      },
+      "latency_ms": 19.75,
+      "step_tokens": 4917
+    },
+    {
+      "step": 2,
+      "tool": "search_policies",
+      "arguments": {
+        "query": "late order delay notification customer credit"
+      },
+      "output": {
+        "ok": true,
+        "query": "late order delay notification customer credit",
+        "passages": [
+          {
+            "citation": "[03_shipping_policy.md#0]",
+            "effective_date": "2026-02-15",
+            "section": "Shipping and Delivery Policy",
+            "text": "[Document: Shipping and Delivery Policy | File: 03_shipping_policy.md | Section: Shipping and Delivery Policy | Effective Date: 2026-02-15]\n**Document ID:** POL-SHP-003  \n**Effective date:** 2026-02-15  \n**Owner:** Logistics\n\nIn-stock orders normally leave the warehouse within 2 business days after credit and order validation. Made-to-order products have a quoted lead time. Tracking details are emailed when the carrier accepts the shipment."
+          },
+          {
+            "citation": "[06_credit_terms_policy.md#0]",
+            "effective_date": "2025-10-01",
+            "section": "Credit Terms and Payment",
+            "text": "[Document: Credit Terms and Payment | File: 06_credit_terms_policy.md | Section: Credit Terms and Payment | Effective Date: 2025-10-01]\n**Document ID:** POL-CRD-006  \n**Effective date:** 2025-10-01  \n**Owner:** Finance\n\nApproved business accounts may qualify for Net 30 terms, subject to a credit limit and periodic review. New customers and accounts without an approved credit profile must prepay by card, bank transfer, or approved purchase order arrangement.\n\nInvoices are due 30 calendar days from invoice date. Past-due balances may result in shipment holds. Disputed invoice amounts should be raised within 15 calendar days; undisputed portions remain payable by the due date. Credit terms are not activated merely because a customer requests them."
+          },
+          {
+            "citation": "[10_privacy_customer_data.md#0]",
+            "effective_date": "2025-09-01",
+            "section": "Customer Data and Email Handling",
+            "text": "[Document: Customer Data and Email Handling | File: 10_privacy_customer_data.md | Section: Customer Data and Email Handling | Effective Date: 2025-09-01]\n**Document ID:** POL-PRI-010  \n**Effective date:** 2025-09-01  \n**Owner:** Information Security\n\nUse customer contact and order data only for order fulfillment, support, billing, and approved business purposes. Verify the requester before disclosing order details, delivery addresses, or account terms. Do not include payment card data, passwords, or sensitive credentials in email replies.\n\nForward suspected phishing or misdirected customer data to Information Security. Retain customer correspondence in the approved customer record system."
+          },
+          {
+            "citation": "[07_order_changes_cancellations.md#0]",
+            "effective_date": "2026-01-01",
+            "section": "Order Changes and Cancellations",
+            "text": "[Document: Order Changes and Cancellations | File: 07_order_changes_cancellations.md | Section: Order Changes and Cancellations | Effective Date: 2026-01-01]\n**Document ID:** POL-ORD-007  \n**Effective date:** 2026-01-01  \n**Owner:** Order Management\n\nCustomers may request a change or cancellation before an order enters picking. Once picking begins, changes require warehouse approval and may incur handling costs. Shipped orders cannot be cancelled; customers should follow the returns process after delivery.\n\nRequests must include the order ID and exact requested change. Do not promise a cancellation until the order system confirms that the status is eligible and the change has been saved."
+          }
+        ]
+      },
+      "latency_ms": 3.07,
+      "step_tokens": 4917
+    },
+    {
+      "step": 2,
+      "tool": "search_policies",
+      "arguments": {
+        "query": "delay apology goodwill discount days late"
+      },
+      "output": {
+        "ok": true,
+        "query": "delay apology goodwill discount days late",
+        "passages": [
+          {
+            "citation": "[03_shipping_policy.md#1]",
+            "effective_date": "2026-02-15",
+            "section": "Shipping and Delivery Policy",
+            "text": "[Document: Shipping and Delivery Policy | File: 03_shipping_policy.md | Section: Shipping and Delivery Policy | Effective Date: 2026-02-15]\n| Service | Typical transit after dispatch | Intended use |\n|---|---:|---|\n| Ground | 3–7 business days | Standard parcels |\n| Expedited | 1–3 business days | Time-sensitive parcels |\n| LTL freight | 2–8 business days | Palletized or oversized freight |"
+          },
+          {
+            "citation": "[05_bulk_pricing_policy.md#1]",
+            "effective_date": "2026-01-15",
+            "section": "Bulk and Volume Pricing",
+            "text": "[Document: Bulk and Volume Pricing | File: 05_bulk_pricing_policy.md | Section: Bulk and Volume Pricing | Effective Date: 2026-01-15]\n| Eligible line quantity | Indicative discount |\n|---:|---:|\n| 10–24 units | 3% |\n| 25–49 units | 5% |\n| 50–99 units | 8% |\n| 100+ units | Quote required |"
+          },
+          {
+            "citation": "[06_credit_terms_policy.md#0]",
+            "effective_date": "2025-10-01",
+            "section": "Credit Terms and Payment",
+            "text": "[Document: Credit Terms and Payment | File: 06_credit_terms_policy.md | Section: Credit Terms and Payment | Effective Date: 2025-10-01]\n**Document ID:** POL-CRD-006  \n**Effective date:** 2025-10-01  \n**Owner:** Finance\n\nApproved business accounts may qualify for Net 30 terms, subject to a credit limit and periodic review. New customers and accounts without an approved credit profile must prepay by card, bank transfer, or approved purchase order arrangement.\n\nInvoices are due 30 calendar days from invoice date. Past-due balances may result in shipment holds. Disputed invoice amounts should be raised within 15 calendar days; undisputed portions remain payable by the due date. Credit terms are not activated merely because a customer requests them."
+          },
+          {
+            "citation": "[01_returns_policy.md#3]",
+            "effective_date": "2026-01-01",
+            "section": "Standard returns",
+            "text": "[Document: Returns and RMA Policy | File: 01_returns_policy.md | Section: Standard returns | Effective Date: 2026-01-01]\nCustom-built, cut-to-length, and special-order products are non-returnable unless defective or shipped incorrectly. Refunds are issued to the original payment method after inspection, normally within 10 business days."
+          }
+        ]
+      },
+      "latency_ms": 1.96,
+      "step_tokens": 4917
+    },
+    {
+      "step": 3,
+      "tool": "query_orders",
+      "arguments": {},
+      "output": {
+        "ok": true,
+        "count": 500,
+        "orders": [
+          {
+            "order_id": "MS-10422",
+            "customer_name": "Drew Shah",
+            "customer_company": "Harbor Mechanical",
+            "order_date": "2026-05-21",
+            "status": "Shipped",
+            "carrier": "Old Dominion",
+            "ship_date": "2026-05-26",
+            "delivery_date": null,
+            "total": 6980.21,
+            "items": [
+              {
+                "order_id": "MS-10422",
+                "line_no": 1,
+                "sku": "MS-VLV-0310",
+                "product_name": "304 Reducer 4 in",
+                "quantity": 12,
+                "unit_price": 543.63
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10423",
+            "customer_name": "Avery Diaz",
+            "customer_company": "Cedar Industrial Services",
+            "order_date": "2026-11-22",
+            "status": "Delivered",
+            "carrier": "Old Dominion",
+            "ship_date": "2026-11-23",
+            "delivery_date": "2026-11-30",
+            "total": 1746.67,
+            "items": [
+              {
+                "order_id": "MS-10423",
+                "line_no": 1,
+                "sku": "MS-VLV-0395",
+                "product_name": "Brass Pressure sensor 6 in",
+                "quantity": 11,
+                "unit_price": 148.4
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10424",
+            "customer_name": "Riley Reed",
+            "customer_company": "Harbor Mechanical",
+            "order_date": "2026-10-30",
+            "status": "Shipped",
+            "carrier": "DHL",
+            "ship_date": "2026-11-07",
+            "delivery_date": null,
+            "total": 20358.68,
+            "items": [
+              {
+                "order_id": "MS-10424",
+                "line_no": 1,
+                "sku": "MS-VLV-0349",
+                "product_name": "Ptfe Mechanical seal 3/4 in",
+                "quantity": 11,
+                "unit_price": 1128.0
+              },
+              {
+                "order_id": "MS-10424",
+                "line_no": 2,
+                "sku": "MS-VLV-0311",
+                "product_name": "Brass Temperature sensor 1.5 in",
+                "quantity": 8,
+                "unit_price": 827.35
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10425",
+            "customer_name": "Reese Owens",
+            "customer_company": "Atlas Fluid Controls",
+            "order_date": "2025-11-25",
+            "status": "Delivered",
+            "carrier": "FedEx",
+            "ship_date": "2025-12-03",
+            "delivery_date": "2025-12-04",
+            "total": 20450.16,
+            "items": [
+              {
+                "order_id": "MS-10425",
+                "line_no": 1,
+                "sku": "MS-VLV-0305",
+                "product_name": "316 Flow sensor 3 in",
+                "quantity": 5,
+                "unit_price": 1233.33
+              },
+              {
+                "order_id": "MS-10425",
+                "line_no": 2,
+                "sku": "MS-VLV-0377",
+                "product_name": "Ptfe Flow sensor 3 in",
+                "quantity": 11,
+                "unit_price": 434.75
+              },
+              {
+                "order_id": "MS-10425",
+                "line_no": 3,
+                "sku": "MS-VLV-0326",
+                "product_name": "316 Ball valve 4 in",
+                "quantity": 7,
+                "unit_price": 1166.2
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10426",
+            "customer_name": "Quinn Jensen",
+            "customer_company": "Atlas Fluid Controls",
+            "order_date": "2025-04-29",
+            "status": "Cancelled",
+            "carrier": "",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 11568.42,
+            "items": [
+              {
+                "order_id": "MS-10426",
+                "line_no": 1,
+                "sku": "MS-VLV-0368",
+                "product_name": "316 Check valve 1/2 in",
+                "quantity": 9,
+                "unit_price": 1201.29
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10427",
+            "customer_name": "Robin Carter",
+            "customer_company": "Cedar Industrial Services",
+            "order_date": "2026-06-15",
+            "status": "Shipped",
+            "carrier": "XPO Freight",
+            "ship_date": "2026-06-17",
+            "delivery_date": null,
+            "total": 12491.49,
+            "items": [
+              {
+                "order_id": "MS-10427",
+                "line_no": 1,
+                "sku": "MS-VLV-0394",
+                "product_name": "304 Elbow fitting 1 in",
+                "quantity": 9,
+                "unit_price": 77.8
+              },
+              {
+                "order_id": "MS-10427",
+                "line_no": 2,
+                "sku": "MS-VLV-0213",
+                "product_name": "Brass Gear pump 3/4 in",
+                "quantity": 3,
+                "unit_price": 1822.93
+              },
+              {
+                "order_id": "MS-10427",
+                "line_no": 3,
+                "sku": "MS-VLV-0252",
+                "product_name": "Ductile Gear motor 2 in",
+                "quantity": 5,
+                "unit_price": 473.54
+              },
+              {
+                "order_id": "MS-10427",
+                "line_no": 4,
+                "sku": "MS-VLV-0268",
+                "product_name": "304 Flange adapter 2 in",
+                "quantity": 8,
+                "unit_price": 392.2
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10428",
+            "customer_name": "Avery Young",
+            "customer_company": "Cedar Industrial Services",
+            "order_date": "2025-06-12",
+            "status": "Shipped",
+            "carrier": "UPS",
+            "ship_date": "2025-06-17",
+            "delivery_date": null,
+            "total": 24507.22,
+            "items": [
+              {
+                "order_id": "MS-10428",
+                "line_no": 1,
+                "sku": "MS-VLV-0223",
+                "product_name": "Ptfe Packing set 1.5 in",
+                "quantity": 2,
+                "unit_price": 1662.81
+              },
+              {
+                "order_id": "MS-10428",
+                "line_no": 2,
+                "sku": "MS-VLV-0257",
+                "product_name": "Carbon Flow sensor 3 in",
+                "quantity": 11,
+                "unit_price": 762.55
+              },
+              {
+                "order_id": "MS-10428",
+                "line_no": 3,
+                "sku": "MS-VLV-0229",
+                "product_name": "Carbon Mechanical seal 3/4 in",
+                "quantity": 3,
+                "unit_price": 1266.89
+              },
+              {
+                "order_id": "MS-10428",
+                "line_no": 4,
+                "sku": "MS-VLV-0318",
+                "product_name": "Brass Servo motor 4 in",
+                "quantity": 8,
+                "unit_price": 923.7
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10429",
+            "customer_name": "Robin Reed",
+            "customer_company": "Keystone Manufacturing",
+            "order_date": "2025-09-07",
+            "status": "Shipped",
+            "carrier": "FedEx",
+            "ship_date": "2025-09-12",
+            "delivery_date": null,
+            "total": 14553.66,
+            "items": [
+              {
+                "order_id": "MS-10429",
+                "line_no": 1,
+                "sku": "MS-VLV-0248",
+                "product_name": "Brass Check valve 1/2 in",
+                "quantity": 3,
+                "unit_price": 1455.42
+              },
+              {
+                "order_id": "MS-10429",
+                "line_no": 2,
+                "sku": "MS-VLV-0353",
+                "product_name": "Brass Flow sensor 3 in",
+                "quantity": 2,
+                "unit_price": 204.68
+              },
+              {
+                "order_id": "MS-10429",
+                "line_no": 3,
+                "sku": "MS-VLV-0330",
+                "product_name": "Epdm Induction motor 1 in",
+                "quantity": 5,
+                "unit_price": 135.67
+              },
+              {
+                "order_id": "MS-10429",
+                "line_no": 4,
+                "sku": "MS-VLV-0391",
+                "product_name": "Ptfe Packing set 1.5 in",
+                "quantity": 7,
+                "unit_price": 1163.94
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10430",
+            "customer_name": "Avery Kim",
+            "customer_company": "Pioneer Plant Maintenance",
+            "order_date": "2026-08-25",
+            "status": "Delivered",
+            "carrier": "Customer pickup",
+            "ship_date": "2026-09-02",
+            "delivery_date": "2026-09-05",
+            "total": 37350.56,
+            "items": [
+              {
+                "order_id": "MS-10430",
+                "line_no": 1,
+                "sku": "MS-VLV-0238",
+                "product_name": "Ductile Reducer 4 in",
+                "quantity": 6,
+                "unit_price": 253.21
+              },
+              {
+                "order_id": "MS-10430",
+                "line_no": 2,
+                "sku": "MS-VLV-0314",
+                "product_name": "Ptfe Globe valve 1 in",
+                "quantity": 6,
+                "unit_price": 1517.35
+              },
+              {
+                "order_id": "MS-10430",
+                "line_no": 3,
+                "sku": "MS-VLV-0337",
+                "product_name": "Epdm O-ring kit 3 in",
+                "quantity": 9,
+                "unit_price": 1557.81
+              },
+              {
+                "order_id": "MS-10430",
+                "line_no": 4,
+                "sku": "MS-VLV-0323",
+                "product_name": "Epdm Pressure sensor 6 in",
+                "quantity": 9,
+                "unit_price": 1140.38
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10431",
+            "customer_name": "Cameron Irwin",
+            "customer_company": "Evergreen Energy",
+            "order_date": "2026-01-28",
+            "status": "Picking",
+            "carrier": "",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 15151.33,
+            "items": [
+              {
+                "order_id": "MS-10431",
+                "line_no": 1,
+                "sku": "MS-VLV-0281",
+                "product_name": "Epdm Flow sensor 3 in",
+                "quantity": 12,
+                "unit_price": 1180.01
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10432",
+            "customer_name": "Alex Nguyen",
+            "customer_company": "Summit Waterworks",
+            "order_date": "2026-05-23",
+            "status": "Cancelled",
+            "carrier": "Old Dominion",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 33888.06,
+            "items": [
+              {
+                "order_id": "MS-10432",
+                "line_no": 1,
+                "sku": "MS-VLV-0225",
+                "product_name": "Epdm Centrifugal pump 3 in",
+                "quantity": 8,
+                "unit_price": 1402.59
+              },
+              {
+                "order_id": "MS-10432",
+                "line_no": 2,
+                "sku": "MS-VLV-0312",
+                "product_name": "316 Induction motor 1/2 in",
+                "quantity": 1,
+                "unit_price": 1472.12
+              },
+              {
+                "order_id": "MS-10432",
+                "line_no": 3,
+                "sku": "MS-VLV-0334",
+                "product_name": "Carbon Reducer 4 in",
+                "quantity": 12,
+                "unit_price": 1581.52
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10433",
+            "customer_name": "Robin Foster",
+            "customer_company": "Blue Ridge Fabrication",
+            "order_date": "2026-04-26",
+            "status": "Delivered",
+            "carrier": "DHL",
+            "ship_date": "2026-05-02",
+            "delivery_date": "2026-05-08",
+            "total": 19216.72,
+            "items": [
+              {
+                "order_id": "MS-10433",
+                "line_no": 1,
+                "sku": "MS-VLV-0359",
+                "product_name": "304 Temperature sensor 1.5 in",
+                "quantity": 11,
+                "unit_price": 815.81
+              },
+              {
+                "order_id": "MS-10433",
+                "line_no": 2,
+                "sku": "MS-VLV-0377",
+                "product_name": "Ptfe Flow sensor 3 in",
+                "quantity": 2,
+                "unit_price": 434.75
+              },
+              {
+                "order_id": "MS-10433",
+                "line_no": 3,
+                "sku": "MS-VLV-0301",
+                "product_name": "Ductile Mechanical seal 3/4 in",
+                "quantity": 6,
+                "unit_price": 1352.69
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10434",
+            "customer_name": "Devon Turner",
+            "customer_company": "Northline Process Systems",
+            "order_date": "2026-09-25",
+            "status": "Pending",
+            "carrier": "",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 34579.99,
+            "items": [
+              {
+                "order_id": "MS-10434",
+                "line_no": 1,
+                "sku": "MS-VLV-0258",
+                "product_name": "Ptfe Induction motor 1 in",
+                "quantity": 7,
+                "unit_price": 1671.28
+              },
+              {
+                "order_id": "MS-10434",
+                "line_no": 2,
+                "sku": "MS-VLV-0391",
+                "product_name": "Ptfe Packing set 1.5 in",
+                "quantity": 2,
+                "unit_price": 1163.94
+              },
+              {
+                "order_id": "MS-10434",
+                "line_no": 3,
+                "sku": "MS-VLV-0223",
+                "product_name": "Ptfe Packing set 1.5 in",
+                "quantity": 11,
+                "unit_price": 1662.81
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10435",
+            "customer_name": "Skyler Grant",
+            "customer_company": "Pioneer Plant Maintenance",
+            "order_date": "2025-01-30",
+            "status": "Pending",
+            "carrier": "",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 12363.96,
+            "items": [
+              {
+                "order_id": "MS-10435",
+                "line_no": 1,
+                "sku": "MS-VLV-0291",
+                "product_name": "316 Submersible pump 6 in",
+                "quantity": 3,
+                "unit_price": 1451.33
+              },
+              {
+                "order_id": "MS-10435",
+                "line_no": 2,
+                "sku": "MS-VLV-0295",
+                "product_name": "Epdm Packing set 1.5 in",
+                "quantity": 4,
+                "unit_price": 577.11
+              },
+              {
+                "order_id": "MS-10435",
+                "line_no": 3,
+                "sku": "MS-VLV-0310",
+                "product_name": "304 Reducer 4 in",
+                "quantity": 9,
+                "unit_price": 543.63
+              }
+            ]
+          },
+          {
+            "order_id": "MS-10436",
+            "customer_name": "Logan Grant",
+            "customer_company": "Summit Waterworks",
+            "order_date": "2025-06-29",
+            "status": "Pending",
+            "carrier": "",
+            "ship_date": null,
+            "delivery_date": null,
+            "total": 9081.76,
+            "items": [
+              {
+                "order_id": "MS-10436",
+                "line_no": 1,
+                "sku": "MS-VLV-0327",
+                "product_name": "Carbon Diaphragm pump 1.5 in",
+                "quantity": 3,
+                "unit_price": 1325.21
+              },
+              {
+                "order_id": "MS-10436",
+                "line_no": 2,
+                "sku": "MS-VLV-0349",
+                "product_name": "Ptfe Mechanical seal 3/4 in",
+                "quantity": 4,
+                "unit_price": 1128.0
+              }
+            ]
+          }
+        ]
+      },
+      "latency_ms": 20.11,
+      "step_tokens": 7308
+    }
+  ]
+}

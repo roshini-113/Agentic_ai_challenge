@@ -1,0 +1,201 @@
+sku,name,category,unit_price,stock,specs
+MS-VLV-0200,316 Gate valve 1/2 in,Valves,1189.43,6,Material: 316 stainless steel; Size: 1/2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0201,Carbon Centrifugal pump 3 in,Pumps,426.92,188,Material: carbon steel; Size: 3 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0202,Ptfe Elbow fitting 1 in,Fittings,1099.78,8,Material: PTFE; Size: 1 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0203,Ductile Pressure sensor 6 in,Sensors,418.54,129,Material: ductile iron; Size: 6 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0204,Epdm Induction motor 2 in,Motors,1329.75,179,Material: EPDM; Size: 2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0205,304 Mechanical seal 3/4 in,Seals,840.95,71,Material: 304 stainless steel; Size: 3/4 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0206,Brass Ball valve 4 in,Valves,1296.99,87,Material: brass; Size: 4 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0207,316 Diaphragm pump 1.5 in,Pumps,412.45,195,Material: 316 stainless steel; Size: 1.5 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0208,Carbon Pipe coupling 1/2 in,Fittings,187.91,24,Material: carbon steel; Size: 1/2 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0209,Ptfe Flow sensor 3 in,Sensors,1124.03,206,Material: PTFE; Size: 3 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0210,Ductile Servo motor 1 in,Motors,1000.37,236,Material: ductile iron; Size: 1 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0211,Epdm Gasket set 6 in,Seals,1029.34,212,Material: EPDM; Size: 6 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0212,304 Butterfly valve 2 in,Valves,1308.78,11,Material: 304 stainless steel; Size: 2 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0213,Brass Gear pump 3/4 in,Pumps,1822.93,218,Material: brass; Size: 3/4 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0214,316 Reducer 4 in,Fittings,714.39,116,Material: 316 stainless steel; Size: 4 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0215,Carbon Temperature sensor 1.5 in,Sensors,696.17,53,Material: carbon steel; Size: 1.5 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0216,Ptfe Gear motor 1/2 in,Motors,1133.93,43,Material: PTFE; Size: 1/2 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0217,Ductile O-ring kit 3 in,Seals,864.86,69,Material: ductile iron; Size: 3 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0218,Epdm Check valve 1 in,Valves,1562.10,198,Material: EPDM; Size: 1 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0219,304 Submersible pump 6 in,Pumps,1523.54,206,Material: 304 stainless steel; Size: 6 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0220,Brass Flange adapter 2 in,Fittings,508.50,54,Material: brass; Size: 2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0221,316 Level sensor 3/4 in,Sensors,1218.76,101,Material: 316 stainless steel; Size: 3/4 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0222,Carbon Induction motor 4 in,Motors,503.26,63,Material: carbon steel; Size: 4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0223,Ptfe Packing set 1.5 in,Seals,1662.81,102,Material: PTFE; Size: 1.5 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0224,Ductile Globe valve 1/2 in,Valves,1845.10,35,Material: ductile iron; Size: 1/2 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0225,Epdm Centrifugal pump 3 in,Pumps,1402.59,220,Material: EPDM; Size: 3 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0226,304 Elbow fitting 1 in,Fittings,1167.48,202,Material: 304 stainless steel; Size: 1 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0227,Brass Pressure sensor 6 in,Sensors,722.89,152,Material: brass; Size: 6 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0228,316 Servo motor 2 in,Motors,1797.02,220,Material: 316 stainless steel; Size: 2 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0229,Carbon Mechanical seal 3/4 in,Seals,1266.89,137,Material: carbon steel; Size: 3/4 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0230,Ptfe Gate valve 4 in,Valves,222.36,111,Material: PTFE; Size: 4 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0231,Ductile Diaphragm pump 1.5 in,Pumps,23.95,184,Material: ductile iron; Size: 1.5 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0232,Epdm Pipe coupling 1/2 in,Fittings,948.07,27,Material: EPDM; Size: 1/2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0233,304 Flow sensor 3 in,Sensors,298.00,195,Material: 304 stainless steel; Size: 3 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0234,Brass Gear motor 1 in,Motors,1115.27,125,Material: brass; Size: 1 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0235,316 Gasket set 6 in,Seals,1720.11,224,Material: 316 stainless steel; Size: 6 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0236,Carbon Ball valve 2 in,Valves,124.12,224,Material: carbon steel; Size: 2 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0237,Ptfe Gear pump 3/4 in,Pumps,1358.85,208,Material: PTFE; Size: 3/4 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0238,Ductile Reducer 4 in,Fittings,253.21,121,Material: ductile iron; Size: 4 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0239,Epdm Temperature sensor 1.5 in,Sensors,984.70,155,Material: EPDM; Size: 1.5 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0240,304 Induction motor 1/2 in,Motors,1719.77,193,Material: 304 stainless steel; Size: 1/2 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0241,Brass O-ring kit 3 in,Seals,748.95,171,Material: brass; Size: 3 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0242,316 Butterfly valve 1 in,Valves,1666.09,115,Material: 316 stainless steel; Size: 1 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0243,Carbon Submersible pump 6 in,Pumps,429.65,86,Material: carbon steel; Size: 6 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0244,Ptfe Flange adapter 2 in,Fittings,1096.02,1,Material: PTFE; Size: 2 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0245,Ductile Level sensor 3/4 in,Sensors,437.42,231,Material: ductile iron; Size: 3/4 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0246,Epdm Servo motor 4 in,Motors,147.81,60,Material: EPDM; Size: 4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0247,304 Packing set 1.5 in,Seals,410.48,33,Material: 304 stainless steel; Size: 1.5 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0248,Brass Check valve 1/2 in,Valves,1455.42,206,Material: brass; Size: 1/2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0249,316 Centrifugal pump 3 in,Pumps,190.80,168,Material: 316 stainless steel; Size: 3 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0250,Carbon Elbow fitting 1 in,Fittings,794.00,119,Material: carbon steel; Size: 1 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0251,Ptfe Pressure sensor 6 in,Sensors,129.04,186,Material: PTFE; Size: 6 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0252,Ductile Gear motor 2 in,Motors,473.54,48,Material: ductile iron; Size: 2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0253,Epdm Mechanical seal 3/4 in,Seals,790.89,71,Material: EPDM; Size: 3/4 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0254,304 Globe valve 4 in,Valves,1620.06,19,Material: 304 stainless steel; Size: 4 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0255,Brass Diaphragm pump 1.5 in,Pumps,110.68,138,Material: brass; Size: 1.5 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0256,316 Pipe coupling 1/2 in,Fittings,1715.10,217,Material: 316 stainless steel; Size: 1/2 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0257,Carbon Flow sensor 3 in,Sensors,762.55,123,Material: carbon steel; Size: 3 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0258,Ptfe Induction motor 1 in,Motors,1671.28,42,Material: PTFE; Size: 1 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0259,Ductile Gasket set 6 in,Seals,1823.09,67,Material: ductile iron; Size: 6 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0260,Epdm Gate valve 2 in,Valves,792.95,187,Material: EPDM; Size: 2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0261,304 Gear pump 3/4 in,Pumps,365.89,55,Material: 304 stainless steel; Size: 3/4 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0262,Brass Reducer 4 in,Fittings,1388.29,14,Material: brass; Size: 4 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0263,316 Temperature sensor 1.5 in,Sensors,939.22,218,Material: 316 stainless steel; Size: 1.5 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0264,Carbon Servo motor 1/2 in,Motors,1778.15,20,Material: carbon steel; Size: 1/2 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0265,Ptfe O-ring kit 3 in,Seals,1108.10,172,Material: PTFE; Size: 3 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0266,Ductile Ball valve 1 in,Valves,237.63,227,Material: ductile iron; Size: 1 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0267,Epdm Submersible pump 6 in,Pumps,1152.71,107,Material: EPDM; Size: 6 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0268,304 Flange adapter 2 in,Fittings,392.20,183,Material: 304 stainless steel; Size: 2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0269,Brass Level sensor 3/4 in,Sensors,504.61,33,Material: brass; Size: 3/4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0270,316 Gear motor 4 in,Motors,597.24,192,Material: 316 stainless steel; Size: 4 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0271,Carbon Packing set 1.5 in,Seals,857.58,144,Material: carbon steel; Size: 1.5 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0272,Ptfe Butterfly valve 1/2 in,Valves,1002.95,129,Material: PTFE; Size: 1/2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0273,Ductile Centrifugal pump 3 in,Pumps,1727.73,225,Material: ductile iron; Size: 3 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0274,Epdm Elbow fitting 1 in,Fittings,694.97,40,Material: EPDM; Size: 1 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0275,304 Pressure sensor 6 in,Sensors,1138.59,206,Material: 304 stainless steel; Size: 6 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0276,Brass Induction motor 2 in,Motors,1724.98,26,Material: brass; Size: 2 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0277,316 Mechanical seal 3/4 in,Seals,229.47,27,Material: 316 stainless steel; Size: 3/4 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0278,Carbon Check valve 4 in,Valves,534.18,53,Material: carbon steel; Size: 4 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0279,Ptfe Diaphragm pump 1.5 in,Pumps,1277.49,218,Material: PTFE; Size: 1.5 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0280,Ductile Pipe coupling 1/2 in,Fittings,478.05,232,Material: ductile iron; Size: 1/2 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0281,Epdm Flow sensor 3 in,Sensors,1180.01,212,Material: EPDM; Size: 3 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0282,304 Servo motor 1 in,Motors,24.50,197,Material: 304 stainless steel; Size: 1 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0283,Brass Gasket set 6 in,Seals,314.02,113,Material: brass; Size: 6 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0284,316 Globe valve 2 in,Valves,222.95,226,Material: 316 stainless steel; Size: 2 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0285,Carbon Gear pump 3/4 in,Pumps,1546.98,149,Material: carbon steel; Size: 3/4 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0286,Ptfe Reducer 4 in,Fittings,251.48,78,Material: PTFE; Size: 4 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0287,Ductile Temperature sensor 1.5 in,Sensors,1664.83,53,Material: ductile iron; Size: 1.5 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0288,Epdm Gear motor 1/2 in,Motors,665.94,143,Material: EPDM; Size: 1/2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0289,304 O-ring kit 3 in,Seals,1714.00,60,Material: 304 stainless steel; Size: 3 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0290,Brass Gate valve 1 in,Valves,1632.75,6,Material: brass; Size: 1 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0291,316 Submersible pump 6 in,Pumps,1451.33,105,Material: 316 stainless steel; Size: 6 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0292,Carbon Flange adapter 2 in,Fittings,309.65,179,Material: carbon steel; Size: 2 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0293,Ptfe Level sensor 3/4 in,Sensors,1615.81,219,Material: PTFE; Size: 3/4 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0294,Ductile Induction motor 4 in,Motors,383.62,235,Material: ductile iron; Size: 4 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0295,Epdm Packing set 1.5 in,Seals,577.11,203,Material: EPDM; Size: 1.5 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0296,304 Ball valve 1/2 in,Valves,61.35,49,Material: 304 stainless steel; Size: 1/2 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0297,Brass Centrifugal pump 3 in,Pumps,528.40,17,Material: brass; Size: 3 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0298,316 Elbow fitting 1 in,Fittings,1193.19,102,Material: 316 stainless steel; Size: 1 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0299,Carbon Pressure sensor 6 in,Sensors,229.31,66,Material: carbon steel; Size: 6 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0300,Ptfe Servo motor 2 in,Motors,88.09,152,Material: PTFE; Size: 2 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0301,Ductile Mechanical seal 3/4 in,Seals,1352.69,80,Material: ductile iron; Size: 3/4 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0302,Epdm Butterfly valve 4 in,Valves,723.68,147,Material: EPDM; Size: 4 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0303,304 Diaphragm pump 1.5 in,Pumps,99.32,111,Material: 304 stainless steel; Size: 1.5 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0304,Brass Pipe coupling 1/2 in,Fittings,685.25,17,Material: brass; Size: 1/2 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0305,316 Flow sensor 3 in,Sensors,1233.33,31,Material: 316 stainless steel; Size: 3 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0306,Carbon Gear motor 1 in,Motors,1239.75,83,Material: carbon steel; Size: 1 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0307,Ptfe Gasket set 6 in,Seals,1033.68,49,Material: PTFE; Size: 6 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0308,Ductile Check valve 2 in,Valves,1258.85,231,Material: ductile iron; Size: 2 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0309,Epdm Gear pump 3/4 in,Pumps,761.93,213,Material: EPDM; Size: 3/4 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0310,304 Reducer 4 in,Fittings,543.63,110,Material: 304 stainless steel; Size: 4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0311,Brass Temperature sensor 1.5 in,Sensors,827.35,172,Material: brass; Size: 1.5 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0312,316 Induction motor 1/2 in,Motors,1472.12,203,Material: 316 stainless steel; Size: 1/2 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0313,Carbon O-ring kit 3 in,Seals,537.90,169,Material: carbon steel; Size: 3 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0314,Ptfe Globe valve 1 in,Valves,1517.35,192,Material: PTFE; Size: 1 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0315,Ductile Submersible pump 6 in,Pumps,429.54,50,Material: ductile iron; Size: 6 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0316,Epdm Flange adapter 2 in,Fittings,102.66,121,Material: EPDM; Size: 2 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0317,304 Level sensor 3/4 in,Sensors,777.26,161,Material: 304 stainless steel; Size: 3/4 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0318,Brass Servo motor 4 in,Motors,923.70,62,Material: brass; Size: 4 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0319,316 Packing set 1.5 in,Seals,1653.35,220,Material: 316 stainless steel; Size: 1.5 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0320,Carbon Gate valve 1/2 in,Valves,418.92,205,Material: carbon steel; Size: 1/2 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0321,Ptfe Centrifugal pump 3 in,Pumps,1039.17,234,Material: PTFE; Size: 3 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0322,Ductile Elbow fitting 1 in,Fittings,262.28,118,Material: ductile iron; Size: 1 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0323,Epdm Pressure sensor 6 in,Sensors,1140.38,184,Material: EPDM; Size: 6 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0324,304 Gear motor 2 in,Motors,1661.69,190,Material: 304 stainless steel; Size: 2 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0325,Brass Mechanical seal 3/4 in,Seals,492.84,63,Material: brass; Size: 3/4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0326,316 Ball valve 4 in,Valves,1166.20,70,Material: 316 stainless steel; Size: 4 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0327,Carbon Diaphragm pump 1.5 in,Pumps,1325.21,60,Material: carbon steel; Size: 1.5 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0328,Ptfe Pipe coupling 1/2 in,Fittings,603.71,138,Material: PTFE; Size: 1/2 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0329,Ductile Flow sensor 3 in,Sensors,294.32,98,Material: ductile iron; Size: 3 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0330,Epdm Induction motor 1 in,Motors,135.67,104,Material: EPDM; Size: 1 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0331,304 Gasket set 6 in,Seals,779.70,52,Material: 304 stainless steel; Size: 6 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0332,Brass Butterfly valve 2 in,Valves,1675.66,149,Material: brass; Size: 2 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0333,316 Gear pump 3/4 in,Pumps,891.83,90,Material: 316 stainless steel; Size: 3/4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0334,Carbon Reducer 4 in,Fittings,1581.52,213,Material: carbon steel; Size: 4 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0335,Ptfe Temperature sensor 1.5 in,Sensors,912.44,69,Material: PTFE; Size: 1.5 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0336,Ductile Servo motor 1/2 in,Motors,71.17,86,Material: ductile iron; Size: 1/2 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0337,Epdm O-ring kit 3 in,Seals,1557.81,235,Material: EPDM; Size: 3 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0338,304 Check valve 1 in,Valves,1679.49,151,Material: 304 stainless steel; Size: 1 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0339,Brass Submersible pump 6 in,Pumps,1195.52,34,Material: brass; Size: 6 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0340,316 Flange adapter 2 in,Fittings,110.12,97,Material: 316 stainless steel; Size: 2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0341,Carbon Level sensor 3/4 in,Sensors,851.01,86,Material: carbon steel; Size: 3/4 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0342,Ptfe Gear motor 4 in,Motors,1395.68,212,Material: PTFE; Size: 4 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0343,Ductile Packing set 1.5 in,Seals,1547.56,120,Material: ductile iron; Size: 1.5 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0344,Epdm Globe valve 1/2 in,Valves,1849.83,89,Material: EPDM; Size: 1/2 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0345,304 Centrifugal pump 3 in,Pumps,1449.22,166,Material: 304 stainless steel; Size: 3 in; Pressure rating: 150 psi; Connection: NPT
+MS-VLV-0346,Brass Elbow fitting 1 in,Fittings,1757.69,51,Material: brass; Size: 1 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0347,316 Pressure sensor 6 in,Sensors,455.01,121,Material: 316 stainless steel; Size: 6 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0348,Carbon Induction motor 2 in,Motors,869.94,65,Material: carbon steel; Size: 2 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0349,Ptfe Mechanical seal 3/4 in,Seals,1128.00,191,Material: PTFE; Size: 3/4 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0350,Ductile Gate valve 4 in,Valves,1785.37,27,Material: ductile iron; Size: 4 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0351,Epdm Diaphragm pump 1.5 in,Pumps,1072.86,232,Material: EPDM; Size: 1.5 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0352,304 Pipe coupling 1/2 in,Fittings,1742.77,50,Material: 304 stainless steel; Size: 1/2 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0353,Brass Flow sensor 3 in,Sensors,204.68,197,Material: brass; Size: 3 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0354,316 Servo motor 1 in,Motors,1476.69,144,Material: 316 stainless steel; Size: 1 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0355,Carbon Gasket set 6 in,Seals,993.99,169,Material: carbon steel; Size: 6 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0356,Ptfe Ball valve 2 in,Valves,944.92,87,Material: PTFE; Size: 2 in; Pressure rating: 150 psi; Connection: socket weld
+MS-VLV-0357,Ductile Gear pump 3/4 in,Pumps,1524.51,27,Material: ductile iron; Size: 3/4 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0358,Epdm Reducer 4 in,Fittings,1182.39,212,Material: EPDM; Size: 4 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0359,304 Temperature sensor 1.5 in,Sensors,815.81,187,Material: 304 stainless steel; Size: 1.5 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0360,Brass Gear motor 1/2 in,Motors,869.65,211,Material: brass; Size: 1/2 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0361,316 O-ring kit 3 in,Seals,1578.34,212,Material: 316 stainless steel; Size: 3 in; Pressure rating: 150 psi; Connection: BSP
+MS-VLV-0362,Carbon Butterfly valve 1 in,Valves,1633.15,62,Material: carbon steel; Size: 1 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0363,Ptfe Submersible pump 6 in,Pumps,634.28,126,Material: PTFE; Size: 6 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0364,Ductile Flange adapter 2 in,Fittings,911.19,90,Material: ductile iron; Size: 2 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0365,Epdm Level sensor 3/4 in,Sensors,530.33,152,Material: EPDM; Size: 3/4 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0366,304 Induction motor 4 in,Motors,964.46,48,Material: 304 stainless steel; Size: 4 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0367,Brass Packing set 1.5 in,Seals,1337.18,125,Material: brass; Size: 1.5 in; Pressure rating: class 150; Connection: socket weld
+MS-VLV-0368,316 Check valve 1/2 in,Valves,1201.29,125,Material: 316 stainless steel; Size: 1/2 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0369,Carbon Centrifugal pump 3 in,Pumps,188.47,56,Material: carbon steel; Size: 3 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0370,Ptfe Elbow fitting 1 in,Fittings,578.97,148,Material: PTFE; Size: 1 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0371,Ductile Pressure sensor 6 in,Sensors,1031.96,88,Material: ductile iron; Size: 6 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0372,Epdm Servo motor 2 in,Motors,662.52,116,Material: EPDM; Size: 2 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0373,304 Mechanical seal 3/4 in,Seals,478.57,30,Material: 304 stainless steel; Size: 3/4 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0374,Brass Globe valve 4 in,Valves,237.02,137,Material: brass; Size: 4 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0375,316 Diaphragm pump 1.5 in,Pumps,414.42,123,Material: 316 stainless steel; Size: 1.5 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0376,Carbon Pipe coupling 1/2 in,Fittings,1814.30,213,Material: carbon steel; Size: 1/2 in; Pressure rating: class 150; Connection: BSP
+MS-VLV-0377,Ptfe Flow sensor 3 in,Sensors,434.75,45,Material: PTFE; Size: 3 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0378,Ductile Gear motor 1 in,Motors,1315.09,32,Material: ductile iron; Size: 1 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0379,Epdm Gasket set 6 in,Seals,1802.91,141,Material: EPDM; Size: 6 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0380,304 Gate valve 2 in,Valves,1186.58,192,Material: 304 stainless steel; Size: 2 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0381,Brass Gear pump 3/4 in,Pumps,1616.82,146,Material: brass; Size: 3/4 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0382,316 Reducer 4 in,Fittings,895.00,87,Material: 316 stainless steel; Size: 4 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0383,Carbon Temperature sensor 1.5 in,Sensors,480.54,220,Material: carbon steel; Size: 1.5 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0384,Ptfe Induction motor 1/2 in,Motors,1524.12,102,Material: PTFE; Size: 1/2 in; Pressure rating: 600 psi; Connection: NPT
+MS-VLV-0385,Ductile O-ring kit 3 in,Seals,1075.10,175,Material: ductile iron; Size: 3 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0386,Epdm Ball valve 1 in,Valves,291.33,144,Material: EPDM; Size: 1 in; Pressure rating: 300 psi; Connection: NPT
+MS-VLV-0387,304 Submersible pump 6 in,Pumps,1838.86,30,Material: 304 stainless steel; Size: 6 in; Pressure rating: 600 psi; Connection: flanged
+MS-VLV-0388,Brass Flange adapter 2 in,Fittings,1439.07,97,Material: brass; Size: 2 in; Pressure rating: 600 psi; Connection: socket weld
+MS-VLV-0389,316 Level sensor 3/4 in,Sensors,562.75,150,Material: 316 stainless steel; Size: 3/4 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0390,Carbon Servo motor 4 in,Motors,1059.73,15,Material: carbon steel; Size: 4 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0391,Ptfe Packing set 1.5 in,Seals,1163.94,67,Material: PTFE; Size: 1.5 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0392,Ductile Butterfly valve 1/2 in,Valves,457.43,141,Material: ductile iron; Size: 1/2 in; Pressure rating: 150 psi; Connection: flanged
+MS-VLV-0393,Epdm Centrifugal pump 3 in,Pumps,22.90,115,Material: EPDM; Size: 3 in; Pressure rating: 600 psi; Connection: BSP
+MS-VLV-0394,304 Elbow fitting 1 in,Fittings,77.80,73,Material: 304 stainless steel; Size: 1 in; Pressure rating: 300 psi; Connection: socket weld
+MS-VLV-0395,Brass Pressure sensor 6 in,Sensors,148.40,59,Material: brass; Size: 6 in; Pressure rating: 300 psi; Connection: flanged
+MS-VLV-0396,316 Gear motor 2 in,Motors,796.85,139,Material: 316 stainless steel; Size: 2 in; Pressure rating: class 150; Connection: flanged
+MS-VLV-0397,Carbon Mechanical seal 3/4 in,Seals,1682.21,211,Material: carbon steel; Size: 3/4 in; Pressure rating: class 150; Connection: NPT
+MS-VLV-0398,Ptfe Check valve 4 in,Valves,127.26,202,Material: PTFE; Size: 4 in; Pressure rating: 300 psi; Connection: BSP
+MS-VLV-0399,Ductile Diaphragm pump 1.5 in,Pumps,822.53,119,Material: ductile iron; Size: 1.5 in; Pressure rating: 300 psi; Connection: socket weld
